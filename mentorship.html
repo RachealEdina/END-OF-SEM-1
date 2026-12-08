@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mental Health Mentorship | Welth Gym Club, Entebbe</title>
+<meta name="description" content="Book a private mental health mentorship session at Iron Pulse Gym Club, in person, by video or by phone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="gym.css">
+<link rel="stylesheet" href="mentorship.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="logo" href="index.html"><img class="logo-img" src="./img/Screenshot_20261208-182914.png" alt="">Welth<span>Gym Club</span></a>
+<p class="status" id="open-status" aria-live="polite">Checking opening hours…</p>
+<nav aria-label="Main">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="classes.html">Classes</a></li>
+<li><a href="pricing.html">Pricing</a></li>
+<li><a href="mentorship.html" aria-current="page">Mentorship</a></li>
+<li><a href="login.html">Login / Register</a></li>
+</ul>
+</nav>
+</header>
+<main id="main">
+<section class="wrap">
+<h1>Mental health mentorship</h1>
+<p class="intro">Training helps the body, but some days it is your head that needs the work. Book a private one-to-one session with a mentor and talk it through: stress, worry, low mood, loss, or just feeling stuck. You do not have to be a member.</p>
+<p class="crisis" role="note"><strong>In an emergency?</strong> If you or someone else is in danger right now, call 999 or 112 or go to the nearest hospital. Mentorship is not emergency care.</p>
+
+<form id="booking-form" novalidate>
+<div class="field"><label for="name">Your name</label><input id="name" name="name" required autocomplete="name"></div>
+<div class="field"><label for="phone">Phone or WhatsApp</label><input id="phone" name="phone" type="tel" required autocomplete="tel"></div>
+<div class="field"><label for="email">Email (optional)</label><input id="email" name="email" type="email" autocomplete="email"></div>
+<div class="field"><label for="focus">What would you like support with?</label>
+<select id="focus" name="focus" required>
+<option value="">Choose one</option>
+<option>Stress or burnout</option>
+<option>Anxiety or worry</option>
+<option>Low mood or feeling stuck</option>
+<option>Motivation and building habits</option>
+<option>Grief or loss</option>
+<option>Body image and self-confidence</option>
+<option>Work, study or relationship pressure</option>
+<option>Not sure yet</option>
+</select></div>
+<div class="field"><label for="mode">How would you like to meet?</label>
+<select id="mode" name="mode" required>
+<option value="">Choose one</option>
+<option>In person at the club (private room)</option>
+<option>Video call</option>
+<option>Phone call</option>
+</select></div>
+<div class="field"><label for="date">Preferred date</label><input id="date" name="date" type="date" required>
+<p class="hint">Sessions last 50 minutes. Mon–Sat.</p></div>
+<fieldset>
+<legend>Pick a time</legend>
+<div class="slots" id="slots" role="group" aria-label="Available times"></div>
+<p class="hint" id="slot-hint">Choose a date to see times.</p>
+</fieldset>
+<div class="field"><label for="notes">Anything you want your mentor to know (optional)</label><textarea id="notes" name="notes" rows="4"></textarea></div>
+<div class="field check"><input type="checkbox" id="consent" name="consent"><label for="consent">I understand this is mentorship, not emergency care, and you can contact me to confirm my booking.</label></div>
+<p class="error" id="form-error" role="alert"></p>
+<button class="btn" type="submit">Request my session</button>
+</form>
+
+<div id="confirmation" hidden tabindex="-1">
+<h2>Request received</h2>
+<dl id="summary"></dl>
+<p>Send this on WhatsApp and a mentor will confirm your time within one working day.</p>
+
+<button class="btn" type="button" id="edit-booking">Change details</button>
+</div>
+
+<h2>How it works</h2>
+<ol class="steps">
+<li>Fill in the form and pick a time.</li>
+<li>Submit your request.</li>
+<li>A mentor confirms your time. What you share stays private.</li>
+</ol>
+<p class="note">Session fee: UGX 40,000 (UGX 20,000 for members).confirm with the club.</p>
+</section>
+ <center><p><a class="btn " id="wa-link" href="https://wa.me/256771064608">Join us on WhatsApp</a>
+  <a class="btn" href="https://www.instagram.com/wellthgym" target="_blank" rel="noopener">Follow us on IG</a>
+  <a class="btn" href="https://www.tiktok.com/@wellthgymentebbe" target="_blank" rel="noopener">Follow us on Tiktok</a>
+   </p></center>
+</main>
+<footer class="site-footer">
+<p><strong>Welth Gym Club</strong>, Plot 12, Entebbe, Katabi-Busambaga, sylvester kadduke rd</p>
+<p>Mon–Fri 6:00am–11pm · Sat 7am–9pm · Sun 8am–9pm</p>
+<p><a href="tel:+256700000000">Reach us on </a> · <a href="https://wa.me/256771064608">0771064608</a></p>
+</footer>
+</body>
+</html>

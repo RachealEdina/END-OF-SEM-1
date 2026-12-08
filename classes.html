@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classes |Welth Gym Club, Entebbe</title>
+<meta name="description" content="Group classes at Iron Pulse Gym Club: strength, fat loss and beginner sessions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="gym.css">
+<link rel="stylesheet" href="classes.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="logo" href="index.html"><img class="logo-img" src="./img/Screenshot_20261208-182914.png" alt="">Welth<span>Gym Club</span></a>
+<p class="status" id="open-status" aria-live="polite">Checking opening hours…</p>
+<nav aria-label="Main">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="classes.html" aria-current="page">Classes</a></li>
+<li><a href="pricing.html">Pricing</a></li>
+<li><a href="mentorship.html">Mentorship</a></li>
+<li><a href="login.html">Login / Register</a></li>
+</ul>
+</nav>
+</header>
+
+<main id="main">
+<section class="wrap">
+<h1>Classes</h1>
+<p>What do you want to achieve? Pick a goal and we will show the classes that fit.</p>
+<div class="filters" role="group" aria-label="Filter classes by goal">
+<button type="button" data-goal="all" aria-pressed="true">All classes</button>
+<button type="button" data-goal="strength" aria-pressed="false">Body building</button>
+<button type="button" data-goal="fatloss" aria-pressed="false">weight loss</button>
+<button type="button" data-goal="beginner" aria-pressed="false">I'm new</button>
+<button type="button" data-goal="mental" aria-pressed="false">mental awareness</button>
+</div>
+<p id="filter-count" aria-live="polite"></p>
+<ul class="grid" id="class-list">
+<li class="card" data-goals="strength"><h3>Barbell Basics</h3><p>Squat, deadlift and press with a coach.</p></li>
+<li class="card" data-goals="fatloss"><h3>Burn 45</h3><p>High-energy circuits.</p></li>
+<li class="card" data-goals="beginner fatloss"><h3>Starters</h3><p>Gentle intro to the gym floor.</p></li>
+<li class="card" data-goals="strength beginner"><h3>Women's Strength</h3><p>Women-only. Tue 6-10am.</p></li>
+<li class="card" data-goals="fatloss"><h3>Sunday Cardio Crew</h3><p>Run, row and cycle together. Sun, 8:30am.</p></li>
+<li class="card" data-goals="mental"><h3>Mental awareness</h3><p>One-to-one chats with a trained mentor, Monday to Saturday. Book a time that works for you. <a href="mentorship.html">Book a session</a></p></li>
+</ul>
+
+<h2 class="coaches-title" id="coaches">MEET THE COACHES</h2><br>
+        <div class="coaches">
+          <figure class="coach"><div class="avatar a-teal" role="img" aria-label="Profile picture of Coach David"><img src="./img/pexels-mk_photoz-2149411980-32703420.jpg" alt="" ></div><figcaption><strong>Coach RON</strong><span>Barbell Basics contact :077654398</span></figcaption></figure>
+          <figure class="coach"><div class="avatar a-amber" role="img" aria-label="Profile picture of Coach Grace"><img src="./img/pexels-mk_photoz-2149411980-32703420.jpg" alt="" ></div><figcaption><strong>Coach Grace</strong><span>Burn 45 and Sunday Cardio contact :070864576</span></figcaption></figure>
+          <figure class="coach"><div class="avatar a-pink" role="img" aria-label="Profile picture of Coach Esther"><img src="./img/pexels-mk_photoz-2149411980-32703420.jpg" alt="" ></div><figcaption><strong>Coach Esther</strong><span>Women's Strength contact: 0799362728</span></figcaption></figure>
+          <figure class="coach"><div class="avatar a-violet" role="img" aria-label="Profile picture of Coach Brian"><img src="./img/pexels-mk_photoz-2149411980-32703420.jpg" alt="" ></div><figcaption><strong>Coach Brian</strong><span>Start Here and Personal Training contact :078903641</span></figcaption></figure>
+          <figure class="coach"><div class="avatar a-teal" role="img" aria-label="Profile picture of Mentor Ruth"><img src="./img/pexels-mk_photoz-2149411980-32703420.jpg" alt="" ></div><figcaption><strong>Mentor Ruth</strong><span>Mental awareness contact: 0977483263</span></figcaption></figure>
+          </div>
+
+
+<h2 id="timetable-title">Weekly timetable</h2>
+<div class="table-wrap">
+<table class="week">
+<thead><tr><th scope="col">Day</th><th scope="col">Time</th><th scope="col">Class</th><th scope="col">Coach</th></tr></thead>
+<tbody>
+<tr>
+  <th scope="row">Monday</th>
+  <td>6:00am-10:00am</td>
+  <td colspan="1">Barbell Basics</td>
+  <td>Coach David</td></tr>
+  <td></td>
+  <td>10:00am-11:00pm</td>
+   <td colspan="2">open floor /personal trainings</td>
+</tr>
+   
+<tr>
+  <th scope="row">Tuesday</th>
+  <td>6:00-10:00am</td>
+  <td colspan="1">Women's Strength</td>
+  <td>Coach Esther</td></tr>
+  <td></td>
+  <td>10:00am-11:00pm</td>
+   <td colspan="2">open floor / personal trainings</td>
+</tr>
+
+<tr>
+  <th scope="row">Wednesday</th>
+  <td>6:00am-6:00pm</td>
+  <td colspan="1">open floor/ personal trainings</td>
+  <td>Coach Grace</td></tr>
+   <td></td>
+  <td>6:00pm-11:00pm</td>
+   <td colspan="2">Burn 45</td>
+</tr>
+
+<tr>
+  <th scope="row">Thursday</th>
+  <td>6:00-10:00 am</td>
+  <td colspan="1">Men- only hours</td>
+  <td>Coach David</td></tr>
+   <td></td>
+  <td>10:00am-11:00pm</td>
+   <td colspan="2">open floor / personal trainings</td>
+</tr>
+
+
+<tr>
+  <th scope="row">Friday</th>
+  <td>6:00am-5:00 am</td>
+  <td colspan="2">No group class. The gym floor is open.</td></tr>
+  <td></td>
+  <td>5:00pm-11:00pm</td>
+   <td colspan="2">open dance classes</td>
+</tr>
+
+<tr>
+  <th scope="row">Saturday</th>
+  <td>8:00am-10:00am</td>
+  <td colspan="1">walks/ Jogging</td>
+  <td>Coach Brian</td></tr>
+   <td></td>
+  <td>5:00pm-11:00pm</td>
+   <td colspan="2">open dance classes</td>
+</tr>
+
+<tr>
+  <th scope="row">Sunday</th>
+  <td>8:00am-10:00am</td>
+  <td colspan="1">walks/ Jogging</td>
+   <td>Coach Brian</td></tr>
+   <td></td>
+  <td>5:00pm-11:00pm</td>
+  <td colspan="1">sunday cardio crew</td>
+  <td>Coach Grace</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+<p class="week-note"><h2>NOTE:</h2>Personal Training is done outside group hours at a time that suits you. 
+  Group sessions are for those that prefer group trainings.
+  Mental awareness mentorship is booked on the <a href="mentorship.html">Mentorship page</a>.</p>
+</section>
+</main>
+
+<section id="price-list">
+  <h2> A sneak peak into some of our gym workouts</h2>
+<div class="packs">
+          
+          <article class="pack green"><img src="./img/kids fitness.jpg" height="10%" width="300px" alt="Barbell Basics at the gym"><h3>Kids fitness</h3><p class="price"><span></span></p><p class="pack-action"></p></article>
+          <article class="pack yellow"><img src="./img/outdoor classes.jpg" height="100px" width="300px" alt="Barbell Basics at the gym"><h3>Outdoor classes</h3><p class="price"><span></span></p><p class="pack-action"></p></article>
+          <article class="pack blue"><img src="./img/pexels-jdgromov-4716814.jpg" height="100px" width="300px" alt="Barbell Basics at the gym"><h3>Burn 45</h3><p class="price"><span></span></p><p class="pack-action"></p></article>
+          <article class="pack red"><img src="./img/yoga.jpg" height="100px" width="300px" alt="Barbell Basics at the gym"><h3>Yoga classes</h3><p class="price"><span></span></p><p class="pack-action"></p></article>
+         
+          <article class="pack green"><img src="./img/aerobics.jpg" height="10%" width="300px" alt="Barbell Basics at the gym"><h3>Aerobics</h3><p class="price"><span></span></p><p class="pack-action"></p></article>
+          <article class="pack yellow"><img src="./img/boxing.jpg" height="100px" width="300px" alt="Barbell Basics at the gym"><h3>boxing classes</h3><p class="price"><span></span></p><p class="pack-action"></p></article>
+          <article class="pack blue"><img src="./img/bootcamp.jpg" height="100px" width="300px" alt="Barbell Basics at the gym"><h3>bootcamp</h3><p class="price"><span></span></p><p class="pack-action"></p></article>
+          <article class="pack red"><img src="./img/mentor.jpg" height="100px" width="300px" alt="Barbell Basics at the gym"><h3>Mentorship</h3><p class="price"><span></span></p><p class="pack-action"></p></article>
+         
+        </div> 
+</section>
+
+
+<center><p><a class="btn " id="wa-link" href="https://wa.me/256771064608">Join us on WhatsApp</a>
+  <a class="btn" href="https://www.instagram.com/wellthgym" target="_blank" rel="noopener">Follow us on IG</a>
+  <a class="btn" href="https://www.tiktok.com/@wellthgymentebbe" target="_blank" rel="noopener">Follow us on Tiktok</a>
+   </p></center>
+
+
+<footer class="site-footer">
+<p><strong>Welth Gym Club</strong>, Plot 12, Entebbe, Katabi-Busambaga, sylvester kadduke rd</p>
+<p>Mon–Fri 6:00am–11pm · Sat 7am–9pm · Sun 8am–9pm</p>
+<p><a href="tel:+256700000000">Reach us on </a> · <a href="https://wa.me/256771064608">0771064608</a></p>
+</footer>
+</body>
+</html>

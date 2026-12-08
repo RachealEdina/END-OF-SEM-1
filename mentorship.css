@@ -1,0 +1,114 @@
+form {
+  background: white;
+  padding: 1.4rem;
+  border-radius: 10px;
+  max-width: 34rem;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.intro {
+  max-width: 40rem;
+}
+
+.crisis {
+  max-width: 34rem;
+  margin: 0 0 1.2rem;
+  padding: .8rem 1rem;
+  background: #fde7ea;
+  border-left: 6px solid var(--red);
+  border-radius: 6px;
+  font-size: .95rem;
+}
+
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+legend {
+  font-weight: 600;
+  padding: 0;
+  margin-bottom: .3rem;
+}
+
+.slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.slots button {
+  font: inherit;
+  padding: .5rem 1rem;
+  border: 2px solid var(--navy);
+  border-radius: 99px;
+  background: white;
+  cursor: pointer;
+}
+
+.slots button[aria-pressed="true"] {
+  background: var(--navy);
+  color: white;
+}
+
+.slots button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+.hint {
+  margin: .3rem 0 0;
+  font-size: .9rem;
+}
+
+.error {
+  color: var(--red);
+  font-weight: 600;
+  min-height: 1.4em;
+  margin: 0 0 .8rem;
+}
+
+#confirmation {
+  background: white;
+  padding: 1.4rem;
+  border-radius: 10px;
+  max-width: 34rem;
+  border-left: 6px solid var(--green);
+}
+
+#confirmation dl {
+  margin: 0 0 1rem;
+}
+
+#confirmation dt {
+  font-weight: 600;
+}
+
+#confirmation dd {
+  margin: 0 0 .5rem;
+}
+
+.steps {
+  max-width: 34rem;
+  padding-left: 1.2rem;
+}
+
+.site-header {
+  background-image: url(./img/mental\ health.jpg);
+  color: white;
+  display: flex;
+  flex-wrap: wrap;
+  -items: center;
+  gap: .5rem 1.5rem;
+  padding: .8rem 1.2rem;
+  padding-top: 3%;
+  padding-bottom: 3%;
+  min-height: 100px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
